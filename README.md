@@ -25,12 +25,13 @@ Zero Subscriptions · Zero Ads · Zero Telemetry · 100% Local Privacy
 
 | | Application | Highlights | Platform | Latest Release |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="https://officialmelock.github.io/assets/icons/pdf-manager.png" width="32" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Offline PDF Suite: Viewer, Editor, Win11 OCR, Signatures, Scanner & Converter | Windows 11 (x64) | [`v2.0.0`](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/workpilot.png" width="32" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Offline Business, Project, Meeting Minutes & Finance Suite (SQLite + PDF) | Windows 10/11 (x64) | [`v1.0.0`](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/sunglasses.svg" width="32" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | 10-Module Android Privacy Suite: AES-256 Vault, Decoy Mode, DNS-VPN, Ghost-Cam & Radar | Android 8+ (APK) | [`v4.3.0`](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/andromedalink.png" width="32" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Wireless 60-FPS Android Control (`scrcpy`), QR Pairing & File Explorer | Windows 10/11 (x64) | [`v1.5.0`](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/2do-listy.png" width="32" /> | **[2_DO_Listy](https://github.com/OfficialMelock/2-DO-Listy)** | USB-Portable Task Board, Step Ladder, ISO Calendar & AES-256-GCM Vault | Windows 10/11 (x64) | [`v1.0.0`](https://github.com/OfficialMelock/2-DO-Listy/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/apartmos.png" width="32" /> | **[Apartmos](https://github.com/OfficialMelock/Apartmos)** | Interactive MapLibre 3D Apartment Finder (Europe & USA) with Family Score | Windows 10/11 (x64) | [`v1.0.0`](https://github.com/OfficialMelock/Apartmos/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/pdf-manager.png" width="32" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Offline PDF Suite (EN/DE): Viewer, Editor, Win11 OCR, Signatures, Scanner & Converter | Windows 11 (x64) | [`v2.1.0`](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/workpilot.png" width="32" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Offline Business, Project, Meeting Minutes & Finance Suite (SQLite + PDF, EN/DE) | Windows 10/11 (x64) | [`v1.1.0`](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/allinonebaby.png" width="32" /> | **[AllinOneBaby](https://github.com/OfficialMelock/AllinOneBaby)** | 100% Offline Baby Companion (EN/DE, zero INTERNET): Tracker, U-Heft, 10 HQ Lullabies, 4×30m Audiobooks & First Aid | Android 8+ (APK) | [`v1.0.0`](https://github.com/OfficialMelock/AllinOneBaby/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/sunglasses.svg" width="32" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | 10-Module Android Privacy Suite (EN/DE): AES-256 Vault, Decoy Mode, DNS-VPN, Ghost-Cam & Radar | Android 8+ (APK) | [`v4.4.0`](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/andromedalink.png" width="32" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Wireless 60-FPS Android Control (`scrcpy`), QR Pairing & File Explorer (EN/DE) | Windows 10/11 (x64) | [`v1.6.0`](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/2do-listy.png" width="32" /> | **[2_DO_Listy](https://github.com/OfficialMelock/2-DO-Listy)** | USB-Portable Task Board, Step Ladder, ISO Calendar & AES-256-GCM Vault (EN/DE) | Windows 10/11 (x64) | [`v1.1.0`](https://github.com/OfficialMelock/2-DO-Listy/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/apartmos.png" width="32" /> | **[Apartmos](https://github.com/OfficialMelock/Apartmos)** | Interactive MapLibre 3D Apartment Finder (Europe & USA, EN/DE) with Family Score | Windows 10/11 (x64) | [`v1.1.0`](https://github.com/OfficialMelock/Apartmos/releases/latest) |
 | <img src="https://officialmelock.github.io/assets/icons/findyoursim.png" width="32" /> | **[FindYourSim](https://github.com/OfficialMelock/FindYourSim)** | Live Deep-Search SIM & Travel eSIM Comparator with Live ECB FX & CSV Export | Windows 10/11 (x64) | [`v3.0.0`](https://github.com/OfficialMelock/FindYourSim/releases/latest) |
 
 ---
@@ -43,27 +44,27 @@ Zero Subscriptions · Zero Ads · Zero Telemetry · 100% Local Privacy
       <a href="https://github.com/OfficialMelock/PDF-Manager-Studio">
         <img src="https://officialmelock.github.io/assets/screenshots/pdf-manager/01-viewer-editor.png" alt="PDF Manager Studio" />
       </a><br />
-      <sub><b>PDF Manager Studio v2.0.0</b> — Offline PDF Suite</sub>
+      <sub><b>PDF Manager Studio v2.1.0</b> — Offline PDF Suite (EN/DE)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/OfficialMelock/Sunglasses">
-        <img src="https://officialmelock.github.io/assets/screenshots/sunglasses/01-modules-lock-vpn.png" alt="Sunglasses Android" />
+      <a href="https://github.com/OfficialMelock/AllinOneBaby">
+        <img src="https://officialmelock.github.io/assets/screenshots/allinonebaby/01-home-health-feeding.png" alt="AllinOneBaby Android" />
       </a><br />
-      <sub><b>Sunglasses v4.3.0</b> — 10-Module Android Privacy Suite</sub>
+      <sub><b>AllinOneBaby v1.0.0</b> — 100% Offline Baby Companion (EN/DE)</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/OfficialMelock/Sunglasses">
+        <img src="https://officialmelock.github.io/assets/screenshots/sunglasses/01-modules-lock-vpn.png" alt="Sunglasses Android" />
+      </a><br />
+      <sub><b>Sunglasses v4.4.0</b> — 10-Module Android Privacy Suite (EN/DE)</sub>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/OfficialMelock/WorkPilot">
         <img src="https://officialmelock.github.io/assets/screenshots/workpilot/01-dashboard.png" alt="WorkPilot" />
       </a><br />
-      <sub><b>WorkPilot v1.0.0</b> — Offline Business & Finance Suite</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/OfficialMelock/AndromedaLink">
-        <img src="https://officialmelock.github.io/assets/screenshots/andromedalink/01-wireless-mirror.png" alt="AndromedaLink" />
-      </a><br />
-      <sub><b>AndromedaLink v1.5.0</b> — Wireless Android Control</sub>
+      <sub><b>WorkPilot v1.1.0</b> — Offline Business & Finance Suite (EN/DE)</sub>
     </td>
   </tr>
 </table>
