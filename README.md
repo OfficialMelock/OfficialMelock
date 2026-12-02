@@ -27,7 +27,7 @@ Zero Subscriptions · Zero Ads · Zero Telemetry · 100% Local Privacy
 | :---: | :--- | :--- | :--- | :---: |
 | <img src="https://officialmelock.github.io/assets/icons/pdf-manager.png" width="32" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Offline PDF Suite (EN/DE): Viewer, Editor, Win11 OCR, Signatures, Scanner & Converter | Windows 11 (x64) | [`v2.1.0`](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
 | <img src="https://officialmelock.github.io/assets/icons/workpilot.png" width="32" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Offline Business, Project, Meeting Minutes & Finance Suite (SQLite + PDF, EN/DE) | Windows 10/11 (x64) | [`v1.1.0`](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
-| <img src="https://officialmelock.github.io/assets/icons/allinonebaby.png" width="32" /> | **[AllinOneBaby](https://github.com/OfficialMelock/AllinOneBaby)** | 100% Offline Baby Companion (EN/DE, zero INTERNET): Tracker, U-Heft, 10 HQ Lullabies, 4×30m Audiobooks & First Aid | Android 8+ (APK) | [`v1.0.0`](https://github.com/OfficialMelock/AllinOneBaby/releases/latest) |
+| <img src="https://officialmelock.github.io/assets/icons/allinonebaby.png" width="32" /> | **[AllinOneBaby](https://github.com/OfficialMelock/AllinOneBaby)** | 100% Offline Baby Companion (EN/DE, zero INTERNET): Tracker & Trend Analytics, U-Heft, 10 HQ Lullabies, 4×30m Audiobooks & First Aid | Android 8+ (APK) | [`v1.1.0`](https://github.com/OfficialMelock/AllinOneBaby/releases/latest) |
 | <img src="https://officialmelock.github.io/assets/icons/sunglasses.svg" width="32" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | 10-Module Android Privacy Suite (EN/DE): AES-256 Vault, Decoy Mode, DNS-VPN, Ghost-Cam & Radar | Android 8+ (APK) | [`v4.4.0`](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
 | <img src="https://officialmelock.github.io/assets/icons/andromedalink.png" width="32" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Wireless 60-FPS Android Control (`scrcpy`), QR Pairing & File Explorer (EN/DE) | Windows 10/11 (x64) | [`v1.6.0`](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |
 | <img src="https://officialmelock.github.io/assets/icons/2do-listy.png" width="32" /> | **[2_DO_Listy](https://github.com/OfficialMelock/2-DO-Listy)** | USB-Portable Task Board, Step Ladder, ISO Calendar & AES-256-GCM Vault (EN/DE) | Windows 10/11 (x64) | [`v1.1.0`](https://github.com/OfficialMelock/2-DO-Listy/releases/latest) |
@@ -50,7 +50,7 @@ Zero Subscriptions · Zero Ads · Zero Telemetry · 100% Local Privacy
       <a href="https://github.com/OfficialMelock/AllinOneBaby">
         <img src="https://officialmelock.github.io/assets/screenshots/allinonebaby/01-home-health-feeding.png" alt="AllinOneBaby Android" />
       </a><br />
-      <sub><b>AllinOneBaby v1.0.0</b> — 100% Offline Baby Companion (EN/DE)</sub>
+      <sub><b>AllinOneBaby v1.1.0</b> — 100% Offline Baby Companion (EN/DE)</sub>
     </td>
   </tr>
   <tr>
